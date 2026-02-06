@@ -1,8 +1,11 @@
-# miPrimerRepo
-Un ejemplo de repositorio en github
-
-# Super Repositorio Nuevo 
-Este es el mejor repositorio del mundo por que es el primer repo
-
-# Segunda actualizacion 
-Intento de push hacia nuestro repo 
+# git Flor Basico
+Comando para el flujo de git basico
+´´´sh
+git status
+git add . o git add -a
+git status
+git commit -m "descripcion del cambio del proyecto"
+git push
+´´´
+## Nota:
+Si no me dice quien soy, entonces necesito restaurar la PC.
